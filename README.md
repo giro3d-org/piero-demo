@@ -12,6 +12,9 @@
 
 This project demonstrates the use of the Piero library ([`@giro3d/piero`](https://gitlab.com/giro3d/piero/-/blob/main/packages/piero/README.md?ref_type=heads)) to build a customized instance of Piero.
 
+> [!tip]
+> You can use this project as a template for your own instance of Piero.
+
 ## Getting started
 
 ```shell
